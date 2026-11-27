@@ -6,7 +6,8 @@ def get_route(source_coords, dest_coords):
     source_coords = [longitude, latitude]
     dest_coords   = [longitude, latitude]
     """
-    url = "https://api.openrouteservice.org/v2/directions/driving-car/geojson"
+    url = "https://heigit.org"
+
     
     headers = {
         "Authorization": ORS_API_KEY,
